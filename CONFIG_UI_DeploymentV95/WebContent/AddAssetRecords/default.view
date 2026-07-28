@@ -12,7 +12,7 @@
     <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
       <property name='disabled' value='#{AddAssetRecordsDefaultviewView.getDropDeploymentSealedCount.result.sealed_count == 0 || facesContext.externalContext.userPrincipal.name == &apos;SysAdmin&apos;|| (!securityRoles[&quot;BSUDeveloperRole&quot;])}' />
       <property name='id' value='propertyGroup' />
-      <property name='label' value='Add Asset Records' />
+      <property name='label' value='Add Asset Records     ' />
       <property name='rendered' value='#{AddAssetRecordsDefaultviewView.getDropDeploymentSealedCount.result.sealed_count != 0}' />
       <control component-type='com.webmethods.caf.faces.output.Header' renderer-type='com.webmethods.caf.faces.output.Header'>
         <property name='id' value='header' />
@@ -102,7 +102,7 @@
             <property name='id' value='button' />
             <property name='refresh' value='defaultForm:descriptionStaticCell' />
             <property name='style' value='vertical:center;' />
-            <property name='value' value='Update' />
+            <property name='value' value='Update Me!' />
           </control>
         </control>
       </control>
