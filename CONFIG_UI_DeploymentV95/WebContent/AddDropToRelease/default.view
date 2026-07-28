@@ -15,7 +15,7 @@
       <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
         <property name='disabled' value='#{facesContext.externalContext.userPrincipal.name == &apos;SysAdmin&apos;|| (!securityRoles[&quot;BSUDeveloperRole&quot;])}' />
         <property name='id' value='addDropPropertyGroup' />
-        <property name='label' value='ADD DROP TO RELEASE' />
+        <property name='label' value='ADD DROP TO RELEASE     ' />
         <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
           <property name='id' value='staticRow' />
           <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>

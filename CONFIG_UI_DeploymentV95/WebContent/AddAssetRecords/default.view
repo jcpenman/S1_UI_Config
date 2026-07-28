@@ -114,7 +114,7 @@
           <property name='width' value='45%' />
           <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
             <property name='id' value='wiringPropertyLine' />
-            <property name='label' value='Wiring File Name' />
+            <property name='label' value='Wiring File Name (Must be short!)' />
           </control>
           <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
             <property name='id' value='wiringInputText' />
@@ -132,7 +132,7 @@
             <property name='disabled' value='#{facesContext.externalContext.userPrincipal.name == &apos;SysAdmin&apos;}' />
             <property name='id' value='wiringUpdateButton' />
             <property name='onclick' value='var wiringText  =&#9;CAF.model(&apos;#{activePageBean.clientIds[&apos;wiringInputText&apos;]}&apos;);&#13;&#10;&#13;&#10;if (wiringText.getValue().length &lt; 1) {&#13;&#10;&#9;&#9;return false;&#13;&#10;} ' />
-            <property name='value' value='Update' />
+            <property name='value' value='Update Me, too!' />
           </control>
         </control>
       </control>
@@ -405,7 +405,7 @@
                 <property name='action' value='#{AddAssetRecordsDefaultviewView.clearAddedFilesAction}' signature='java.lang.String action()' />
                 <property name='disabled' value='#{facesContext.externalContext.userPrincipal.name == &apos;SysAdmin&apos;}' />
                 <property name='id' value='addContentButton' />
-                <property name='value' value='Add content' />
+                <property name='value' value='Please add content' />
               </control>
             </facet>
           </control>
