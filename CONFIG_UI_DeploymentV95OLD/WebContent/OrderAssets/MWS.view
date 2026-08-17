@@ -3,9 +3,10 @@
   <property name='pageManagedBean' value='OrderAssetsMWSView' />
   <property name='preferencesBean' value='OrderAssets' />
   <design-time-attribute name='portlet' value='OrderAssets' />
+  <design-time-attribute name='convertedFile' value='true' />
   <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
   </control>
-  <control component-type='javax.faces.HtmlForm' renderer-type='javax.faces.Form'>
+  <control component-type='com.webmethods.caf.faces.command.CommandForm' renderer-type='com.webmethods.caf.faces.Form'>
     <property name='defaultFocus' value='_first' />
     <property name='id' value='defaultForm' />
     <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
@@ -18,7 +19,7 @@
         <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
           <property name='id' value='staticCell' />
           <property name='width' value='90%' />
-          <control component-type='javax.faces.HtmlSelectOneListbox' renderer-type='javax.faces.Listbox'>
+          <control component-type='com.webmethods.caf.faces.select.SelectOneListbox' renderer-type='com.webmethods.caf.faces.Listbox'>
             <property name='disabledClass' value='disabled' />
             <property name='enabledClass' value='enabled' />
             <property name='id' value='mwsAssetsListbox' />
@@ -41,12 +42,12 @@
             <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
               <property name='id' value='staticCell2' />
               <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
-                <property name='action' value='#{OrderAssetsMWSView.upOrderAssetsAction}' />
+                <property name='action' value='#{OrderAssetsMWSView.upOrderAssetsAction}' signature='java.lang.String action()' />
                 <property name='disabled' value='#{OrderAssetsMWSView.getDropDeploymentSealedCount.result.sealed_count==0}' />
                 <property name='id' value='upButton' />
                 <property name='refresh' value='defaultForm:mwsAssetsListbox' />
                 <property name='styleClass' value='portlet-font' />
-                <property name='value' value='Up' />
+                <property name='value' value='Up!' />
                 <property name='width' value='button6' />
               </control>
             </control>
@@ -56,12 +57,12 @@
             <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
               <property name='id' value='staticCell5' />
               <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
-                <property name='action' value='#{OrderAssetsMWSView.downOrderAssetsAction}' />
+                <property name='action' value='#{OrderAssetsMWSView.downOrderAssetsAction}' signature='java.lang.String action()' />
                 <property name='disabled' value='#{OrderAssetsMWSView.getDropDeploymentSealedCount.result.sealed_count==0}' />
                 <property name='id' value='downButton' />
                 <property name='refresh' value='defaultForm:mwsAssetsListbox' />
                 <property name='styleClass' value='portlet-font' />
-                <property name='value' value='Down' />
+                <property name='value' value='Down!' />
                 <property name='width' value='button6' />
               </control>
             </control>
@@ -94,7 +95,7 @@
       <design-time-attribute name='rolledUp' value='true' />
       <property name='id' value='mwsAssetConfirmModalDialog' />
       <facet name='title'>
-        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
           <property name='id' value='htmlOutputText' />
           <property name='value' value='Do you wish to confirm these changes of order?' />
         </control>
@@ -109,7 +110,7 @@
       </facet>
       <facet name='cancel'>
         <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
-          <property name='action' value='#{OrderAssetsMWSView.confirmAction}' />
+          <property name='action' value='#{OrderAssetsMWSView.confirmAction}' signature='java.lang.String action()' />
           <property name='id' value='noButton' />
           <property name='refresh' value='defaultForm:mwsAssetsListbox' />
           <property name='toggle' value='defaultForm:mwsAssetConfirmModalDialog' />
